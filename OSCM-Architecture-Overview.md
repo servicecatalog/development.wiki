@@ -6,7 +6,7 @@
 
 ### The Java EE 6 technology stack is used.
 
-![OSCM Architecture](https://github.com/servicecatalog/development/wiki/images/multitier-techstack.png)
+![OSCM Architecture](https://github.com/servicecatalog/development/wiki/images/multitier-techstack-javaee6.png)
 
 
 
