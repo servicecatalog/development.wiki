@@ -1,12 +1,8 @@
 ### Integration Scenarios and Communication Protocols
 
-OSCM supports bright spectrum of use cases, from **SaaS Marketplace** to **Enterprise IaaS Store**. It offers ready-to-use service provisioning adapters (**APP** and **Controllers**) for IaaS platforms like **AWS** and **OpenStack**, but is open for integrating other systems with developing custom provisioning adapters.
+The integration of OSCM with external systems described in the [https://github.com/servicecatalog/development/wiki/Business-Context](Business Context) is shown on the diagrams bellow. 
 
-The **Service Providers** (Technology Providers, Suppliers, Resellers, Brokers) can define their services with flexible price models and publish them to the OSCM marketplaces. The Service Provider can choose the billing system for the service usage cost calculation. It can use the **OSCM Billing System** or integrate the **OSCM with External Billing System**.
-
-The **End-Users** (Customers) can subscribe and use the services. 
-
-The OSCM operations (subscribing, assigning users to subscriptions etc.) can be a controlled by an **External Approval System**.
+OSCM uses **SOAP** Web Services and **Java RMI** Interfaces to communicate with the external systems through various adapter software.
 
 ***
 
