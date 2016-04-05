@@ -2,7 +2,7 @@
 
 The **Service Providers** (OSCM Technology Providers, Suppliers, Resellers, Brokers) can define their services with flexible price models and publish them to the **OSCM Marketplaces**. The Service Provider can choose the billing system for the service usage cost calculation. It can use the **OSCM Billing System** or integrate the **OSCM with External Billing System**.
 
-The **End-Users** (Customers) can subscribe and use the services.
+The **End-Users** (OSCM Customers) can subscribe and use the services.
 
 The OSCM operations (subscribing, assigning users to subscriptions etc.) can be a controlled by an **External Approval System**.
 
