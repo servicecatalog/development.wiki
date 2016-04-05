@@ -7,7 +7,7 @@ The **End-Users** (Customers) can subscribe and use the services.
 The OSCM operations (subscribing, assigning users to subscriptions etc.) can be a controlled by an **External Approval System**.
 
 OSCM offers flexible **Authentication** for its users. It can use own user store, but also external **LDAP** Systems. OSCM can be participant in an identity federation using **SAML2** profiles for **SSO** (Single-Sign On).
-
+Any Authentication Server which supports SAML2 can be used (e.g **OpenAM**, **ADFS**)
 
 ***
 
