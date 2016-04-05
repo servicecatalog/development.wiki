@@ -12,7 +12,7 @@ OSCM uses **SOAP** Web Services and **Java RMI** Interfaces to communicate with 
 
 ***
 
-### OSCM Integration with any Service Platform or System (IaaS, PaaS, SaaS..)
+### OSCM Integration with any Service Platform (IaaS, PaaS, SaaS...)
 
 ![IaaS](https://github.com/servicecatalog/development/wiki/images/oscm-tech-context-prov.png)
 
