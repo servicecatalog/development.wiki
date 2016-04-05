@@ -18,6 +18,10 @@ OSCM uses **SOAP** Web Services and **Java RMI** Interfaces to communicate with 
 
 ***
 
+### OSCM Integration with External Payment Systems
+
+![IaaS](https://github.com/servicecatalog/development/wiki/images/oscm-tech-context-payment.png)
+
 ### OSCM Integration with External Billing Systems
 
 ![IaaS](https://github.com/servicecatalog/development/wiki/images/oscm-tech-context-billing.png)
