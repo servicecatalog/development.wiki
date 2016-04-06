@@ -33,3 +33,9 @@ OSCM uses **SOAP** Web Services and **Java RMI** Interfaces to communicate with 
 ### Integration with Approval Systems
 
 ![IaaS](https://github.com/servicecatalog/development/wiki/images/oscm-tech-context-approval.png)
+
+***
+
+### Integration with Service Configuration Tools
+
+![IaaS](https://github.com/servicecatalog/development/wiki/images/oscm-tech-context-configtool.png)
