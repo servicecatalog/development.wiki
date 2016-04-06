@@ -6,24 +6,30 @@ OSCM uses **SOAP** Web Services and **Java RMI** Interfaces to communicate with 
 
 ***
 
-### OSCM Integration with IaaS
+### Integration with IaaS
 
 ![IaaS](https://github.com/servicecatalog/development/wiki/images/oscm-tech-context-app.png)
 
 ***
 
-### OSCM Integration with any Service Platform (IaaS, PaaS, SaaS...)
+### Integration with any Service Platform (IaaS, PaaS, SaaS...)
 
 ![IaaS](https://github.com/servicecatalog/development/wiki/images/oscm-tech-context-prov.png)
 
 ***
 
-### OSCM Integration with External Billing Systems
+### Integration with Payment Systems
+
+![IaaS](https://github.com/servicecatalog/development/wiki/images/oscm-tech-context-payment.png)
+
+***
+
+### Integration with Billing Systems
 
 ![IaaS](https://github.com/servicecatalog/development/wiki/images/oscm-tech-context-billing.png)
 
 ***
 
-### OSCM Integration with External Approval Systems
+### Integration with Approval Systems
 
 ![IaaS](https://github.com/servicecatalog/development/wiki/images/oscm-tech-context-approval.png)
