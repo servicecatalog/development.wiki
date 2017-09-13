@@ -71,13 +71,33 @@ Select the XML file which contains service definition(s) and import it. The impo
 ## Prepare Service for Marketplace
 
 Go to `Define service` menu item in `Marketable service` menu.
-TODO
+
+Select the technical service imported previously. Fill in the mandatory fields and decide which parameters will be configurable by the user subscribing to this service (check the `User option` box for these parameters). 
+Save the marketable service. In order to publish this service on a marketplace, the service manager should decide about the price model.
+
+Go to `Define for service` menu item in `Price model` menu.
+
+Select the marketable service and choose `Free of charge`. However this model of free services allows only one subscription. 
+
+Optional:
+
+If you want to create more subscriptions for the same service and organization, you must choose one of the paid models (`pro rata` or `per time unit`). In this case you must set payment type for the service and/or customer.
+
+Go to `Manage payment types` menu item in `Customer` menu. 
+
+You will see a table with the default payment type `Invoice` for new and existing services and organizations.
+Check all the `Invoice` boxes and save the changes.
+
 
 ## Publish Service on Marketplace
 
 Go to `Define publishing options` menu item in `Marketable service` menu.
+
+Select the marketable service and the marketplace created previously. Save the changes.
+
 Go to `Activate or deactivate services` menu item in `Marketable service` menu.
-TODO
+
+The marketable service should appear in a table. Check the box in the column `Active` for this service and save the changes. If the provisioning service specified in the technical service definition is accessible, the service should be activated and visible on the marketplace.
 
 ## Subscribe to Service
 
