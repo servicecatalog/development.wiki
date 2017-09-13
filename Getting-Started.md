@@ -79,7 +79,7 @@ Go to `Define for service` menu item in `Price model` menu.
 
 Select the marketable service and choose `Free of charge`. However this model of free services allows only one subscription. 
 
-Optional:
+*Optional:*
 
 If you want to create more subscriptions for the same service and organization, you must choose one of the paid models (`pro rata` or `per time unit`). In this case you must set payment type for the service and/or customer.
 
@@ -102,5 +102,6 @@ The marketable service should appear in a table. Check the box in the column `Ac
 ## Subscribe to Service
 
 Click the `Go to Marketplace` link above the menus.
-TODO
+
+Select the marketplace and click the `Go to` button. You will be redirected to the marketplace portal and the published service should be visible. Click on `Get it now` button to subscribe. The subscription wizard will guide you through the subscription process.
 
