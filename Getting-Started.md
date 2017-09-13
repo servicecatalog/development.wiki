@@ -18,7 +18,7 @@ Go to `Update configuration settings` menu item in `Operation` menu.
 The most important:  
 - `BASE_URL` used in mails as a link to OSCM;
 - `REPORT_*` settings, used for connecting with Birt report engine;
-- `KAFKA_BOOTSTRAP_SERVERS`, if you test event-based provisioning with Kafka (available as prototype since v17.4.0).
+- `KAFKA_BOOTSTRAP_SERVERS`, if you test event-based provisioning with Kafka (available as prototype since `v17.4.0`).
 
 ## Currency
 
@@ -54,7 +54,7 @@ Give a marketplace name (leave ID blank, it will be generated from the system), 
 
 ## Provisioning Service
 
-OSCM can be integrated with some service provisioning system via SOAP API or Kafka (since v17.4.0). There are some  ready to use sample provisioning systems, which can be found in [OSCM releases](https://github.com/servicecatalog/development/releases):
+OSCM can be integrated with some service provisioning system via SOAP API or Kafka (since `v17.4.0`). There are some  ready to use sample provisioning systems, which can be found in [OSCM releases](https://github.com/servicecatalog/development/releases):
 - `oscm-integrationtests-pack.zip`
 - `oscm-integration-app-pack.zip`
 
