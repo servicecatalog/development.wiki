@@ -7,7 +7,8 @@ The configuration of the OSCM platform is done using the administration portal w
 
 `http:\\<host>:<port>\oscm-portal`
 
-Login into the portal using the operator credentials that you setup by the installation (default: `administrator`, `admin123`)
+Login into the portal using the operator credentials that you setup by the installation  
+(default: `administrator`, `admin123`)
 
 ## Configuration Settings
 
@@ -17,7 +18,7 @@ Go to `Update configuration settings` menu item in `Operation` menu.
 
 The most important:  
 - `BASE_URL` used in mails as a link to OSCM;
-- `REPORT_*` settings, used for connecting with Birt report engine;
+- `REPORT_*` settings, if you want to test the reporting with Birt;
 - `KAFKA_BOOTSTRAP_SERVERS`, if you test event-based provisioning with Kafka (available as prototype since `v17.4.0`).
 
 ## Currency
@@ -58,7 +59,7 @@ OSCM can be integrated with some service provisioning system via SOAP API or Kaf
 - `oscm-integrationtests-pack.zip`
 - `oscm-integration-app-pack.zip`
 
-The packages contain the mock soap-based provisioning applications. The corresponding service definitions (`TechnicalService.xml`) for importing in OSCM can also be found in the packages.
+The packages contain web applications - mocks for soap-based provisioning systems. The corresponding service definitions (`TechnicalService.xml`) for importing in OSCM can also be found in the packages.
 
 Additionally there is a provisioning microservice, event-based with Kafka, packaged as docker image on Docker Hub.
 - [`servicecatalog/provisioning-service`](https://hub.docker.com/r/servicecatalog/provisioning-service/)  
@@ -68,8 +69,9 @@ A sample service definition for this service can be found [here](https://github.
 
 ## Import Service Definitions
 
-The service definitions can be prepared as XML files and imported into the system. The XML schema can be found [here](https://github.com/servicecatalog/development/blob/master/oscm-serviceprovisioning/javares/TechnicalServices.xsd). More details on how to write service definitions can be found in the [Technology Provider Guide](https://github.com/servicecatalog/documentation/blob/master/Development/oscm-doc-user/resources/manuals/integration/en/TechProv.pdf).
-The service definition depends on the provisioning system. For testing you can adapt and use one of the XML files mentioned above.
+The service definitions can be prepared as XML files and imported into the system. They depend on the provisioning system they represent in OSCM. For testing you can adapt and use one of the XML files mentioned above.  
+The XML schema for service definitions can be found [here](https://github.com/servicecatalog/development/blob/master/oscm-serviceprovisioning/javares/TechnicalServices.xsd). More details on how to write service definitions can be found in the [Technology Provider Guide](https://github.com/servicecatalog/documentation/blob/master/Development/oscm-doc-user/resources/manuals/integration/en/TechProv.pdf).
+
 
 Go to `Import service definition` menu item in `Technical service` menu.
 
@@ -84,7 +86,7 @@ Save the marketable service. In order to publish this service on a marketplace, 
 
 Go to `Define for service` menu item in `Price model` menu.
 
-Select the marketable service and choose `Free of charge`. However this model of free services allows only one subscription. 
+Select the marketable service and choose `Free of charge`. However this model of free services allows only one subscription per organization.
 
 *Optional:*
 
