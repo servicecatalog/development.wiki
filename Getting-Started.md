@@ -52,18 +52,35 @@ Go to `Create marketplace` menu item in `Marketplace` menu.
 
 Give a marketplace name (leave ID blank, it will be generated from the system), leave the default settings and select the platform operator organization as marketplace owner. Save the marketplace.
 
-## Import Service Definitions
-
-Go to `Import service definition` menu item in `Technical service` menu.
+## Provisioning Service
 
 TODO
 
+## Import Service Definitions
+
+The service definitions can be prepared as XML files and imported into the system. The XML schema can be found [here](https://github.com/servicecatalog/development/blob/master/oscm-serviceprovisioning/javares/TechnicalServices.xsd). More details on how to write service definitions can be found in the [Technology Provider Guide](https://github.com/servicecatalog/documentation/blob/master/Development/oscm-doc-user/resources/manuals/integration/en/TechProv.pdf).
+
+You can find some service definition samples:
+1. [Service definition for provisioning with Helm](https://github.com/servicecatalog/oscm-helm/blob/master/oscm-demo-helm/oscm-service/TechnicalServicesHelmWordPress.xml).
+TODO add more
+
+Go to `Import service definition` menu item in `Technical service` menu.
+
+Select the XML file which contains service definition(s) and import it. The imported service(s) should appear bellow. With clicking on the service you can see its parameters and check if it can connect with the provisioning service it represents.
+
 ## Prepare Service for Marketplace
 
+Go to `Define service` menu item in `Marketable service` menu.
 TODO
 
 ## Publish Service on Marketplace
 
+Go to `Define publishing options` menu item in `Marketable service` menu.
+Go to `Activate or deactivate services` menu item in `Marketable service` menu.
 TODO
+
 ## Subscribe to Service
+
+Click the `Go to Marketplace` link above the menus.
+TODO
 
