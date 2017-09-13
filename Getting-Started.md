@@ -61,17 +61,15 @@ OSCM can be integrated with some service provisioning system via SOAP API or Kaf
 The packages contain the mock soap-based provisioning applications. The corresponding service definitions (`TechnicalService.xml`) for importing in OSCM can also be found in the packages.
 
 Additionally there is a provisioning microservice, event-based with Kafka, packaged as docker image on Docker Hub.
-- [`servicecatalog/provisioning-service`](https://hub.docker.com/r/servicecatalog/provisioning-service/)
+- [`servicecatalog/provisioning-service`](https://hub.docker.com/r/servicecatalog/provisioning-service/)  
+A sample service definition for this service can be found [here](https://github.com/servicecatalog/oscm-helm/blob/master/oscm-demo-helm/oscm-service/TechnicalServicesHelmWordPress.xml). 
 
  
 
 ## Import Service Definitions
 
 The service definitions can be prepared as XML files and imported into the system. The XML schema can be found [here](https://github.com/servicecatalog/development/blob/master/oscm-serviceprovisioning/javares/TechnicalServices.xsd). More details on how to write service definitions can be found in the [Technology Provider Guide](https://github.com/servicecatalog/documentation/blob/master/Development/oscm-doc-user/resources/manuals/integration/en/TechProv.pdf).
-
-You can find some service definition samples:
-1. [Service definition for provisioning with Helm](https://github.com/servicecatalog/oscm-helm/blob/master/oscm-demo-helm/oscm-service/TechnicalServicesHelmWordPress.xml).
-TODO add more
+The service definition depends on the provisioning system. For testing you can adapt and use one of the XML files mentioned above.
 
 Go to `Import service definition` menu item in `Technical service` menu.
 
