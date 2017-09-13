@@ -54,7 +54,16 @@ Give a marketplace name (leave ID blank, it will be generated from the system), 
 
 ## Provisioning Service
 
-TODO
+OSCM can be integrated with some service provisioning system via SOAP API or Kafka (since v17.4.0). There are some  ready to use sample provisioning systems, which can be found in [OSCM releases](https://github.com/servicecatalog/development/releases):
+- `oscm-integrationtests-pack.zip`
+- `oscm-integration-app-pack.zip`
+
+The packages contain the mock soap-based provisioning applications. The corresponding service definitions (`TechnicalService.xml`) for importing in OSCM can also be found in the packages.
+
+Additionally there is a provisioning microservice, event-based with Kafka, packaged as docker image on Docker Hub.
+- [`servicecatalog/provisioning-service`](https://hub.docker.com/r/servicecatalog/provisioning-service/)
+
+ 
 
 ## Import Service Definitions
 
