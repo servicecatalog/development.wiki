@@ -83,7 +83,7 @@ Go to the `Import service definition` menu option in the `Technical service` men
 
 Select the XML file which contains the service definition(s) and import it. The imported service(s) are listed. By clicking on a service, you can see its parameters and check whether it can connect with the provisioning service it represents.
 
-## Preparing a Service for Marketplace
+## Preparing a Service for a Marketplace
 
 Go to the `Define service` menu option in the `Marketable service` menu.
 
@@ -106,7 +106,7 @@ A table is shown with the default payment type `Invoice` for new and existing se
 Select all `Invoice` check boxes and save the changes.
 
 
-## Publishing the Service on a Marketplace
+## Publishing a Service on a Marketplace
 
 Go to the `Define publishing options` menu option in the `Marketable service` menu.
 
